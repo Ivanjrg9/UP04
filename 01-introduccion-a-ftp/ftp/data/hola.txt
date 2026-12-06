@@ -1,0 +1,1 @@
+Archivo de prueba descargable desde el servidor FTP local
